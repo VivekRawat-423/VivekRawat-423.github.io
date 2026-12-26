@@ -18,3 +18,7 @@ document.querySelectorAll('.media img').forEach(img => {
     box.showModal();
   };
 });
+
+
+
+
