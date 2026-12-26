@@ -13,11 +13,26 @@
 <p><button data-filter="all" aria-pressed="true">All</button> <button data-filter="hardware" aria-pressed="false">Hardware</button> <button data-filter="software" aria-pressed="false">Software</button></p>
 
 <article data-type="hardware">
-<h2>[Project 1 name]</h2>
-<div class="media"><span>Add images/project1.jpg</span><img src="images/project1.jpg" alt="Photo of project 1"></div>
-<details><summary>Details and video</summary>
-<p>[What it does, parts used, your role.]</p>
-<video controls preload="metadata" src="videos/project1.mp4"></video>
+<h2>[Vectra-X]</h2>
+<div class="media"><span>Add images/project1.jpg</span><img src="images/project1.png" alt="Photo of project 1"></div>
+<details>
+  <summary>Details and video</summary>
+  <ul>
+    <li>Architected a dual-channel force-sensing joystick using 10 kg load cells and HX717 24-bit ADCs, implementing interrupt-driven acquisition, signed ADC conversion, startup tare, and independent FreeRTOS sensor tasks.</li>
+
+    <li>Developed a configurable force-to-HID signal-processing pipeline incorporating EMA filtering, tare-offset normalization, deadzone compensation, cubic exponential response shaping, axis inversion, and saturation, mapping force measurements to 10-bit joystick outputs.</li>
+
+    <li>Engineered a multi-input USB HID interface supporting 5 analog axes, 13 physical game buttons, quadrature encoder-based directional inputs, and configurable potentiometer channels, with manually synchronized HID report transmission.</li>
+
+    <li>Implemented a 1 ms periodic HID output scheduler using <code>vTaskDelayUntil()</code>, alongside configurable RP2040 core affinity, interrupt-driven sensor notifications, and queue-based latest-sample delivery.</li>
+
+    <li>Designed robust input-conditioning routines including 8-sample potentiometer oversampling, EMA smoothing, output hysteresis, quadrature state-machine decoding, and software button debouncing.</li>
+
+    <li>Developed an embedded calibration and configuration system with automatic tare, adjustable full-scale sensitivity, deadzone and response curves, axis inversion, OLED-based diagnostics, and flash persistence using versioned configuration data and FNV-1a checksum validation.</li>
+
+    <li>Implemented sensor timeout detection and ADC recovery, plus real-time telemetry for acquisition counts, task execution time, HID report counts, and core assignment.</li>
+  </ul>
+<video controls preload="metadata" src="videos/vid_1.mp4"></video>
 <p class="note">Video file: videos/project1.mp4</p>
 </details>
 </article>
