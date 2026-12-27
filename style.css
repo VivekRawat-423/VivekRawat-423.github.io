@@ -110,3 +110,20 @@ dialog[open]{animation:rise .25s ease}
     text-decoration: none;
     font-weight: bold;
 }
+
+.media-container {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.media {
+    flex: 1;
+    min-width: 0;
+}
+
+.media img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
