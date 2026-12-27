@@ -71,3 +71,42 @@ dialog[open]{animation:rise .25s ease}
     line-height: 1.7;
     margin-bottom: 0;
 }
+
+
+.publication {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 22px;
+    margin: 24px 0;
+    background: #fafafa;
+}
+
+.publication h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.publication h3 {
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.publication p {
+    line-height: 1.7;
+}
+
+.publication .authors {
+    font-size: 0.95rem;
+}
+
+.publication .venue {
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.publication a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
