@@ -55,3 +55,35 @@ dialog[open]{animation:rise .25s ease}
     border: none;
     border-radius: 10px;
 }
+
+.media-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.media {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #f0f0f0;
+}
+
+.media img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .media-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .media {
+        height: 180px;
+    }
+}
