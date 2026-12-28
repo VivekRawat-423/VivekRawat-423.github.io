@@ -3,80 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Projects | Vivek Rawat</title>
+<title>Collaborative Projects | Vivek Rawat</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <nav><a href="index.html">Home</a><a href="projects.html" aria-current="page">Projects</a><a href="collaborativeprojects.html">Collaborative Projects</a><a href="publications.html">Publications</a><a href="contact.html">Contact</a></nav>
 <main>
-<h1>Projects</h1>
-<p><button data-filter="all" aria-pressed="true">All</button> <button data-filter="hardware" aria-pressed="false">Hardware</button> <button data-filter="software" aria-pressed="false">Software</button></p>
+<h1>Collaborative Projects</h1>
 
-<article data-type="hardware">
-<h2>VECTRA-X Custom Force Sensing Haptic HOTAS Controller</h2>
-<div class="media-container">
-    <div class="media">
-        <img src="images/project1.png" alt="Project 1">
-    </div>
-
-    <div class="media">
-        <img src="images/HX717_24-Bit ADC.png" alt="HX717 24-Bit ADC">
-    </div>
-</div>
-<details>
-  <summary>Details</summary>
-  <ul>
-    <li>Architected a dual-channel force-sensing joystick using 10 kg load cells and HX717 24-bit ADCs, implementing interrupt-driven acquisition, signed ADC conversion, startup tare, and independent FreeRTOS sensor tasks.</li>
-
-    <li>Developed a configurable force-to-HID signal-processing pipeline incorporating EMA filtering, tare-offset normalization, deadzone compensation, cubic exponential response shaping, axis inversion, and saturation, mapping force measurements to 10-bit joystick outputs.</li>
-
-    <li>Engineered a multi-input USB HID interface supporting 5 analog axes, 13 physical game buttons, quadrature encoder-based directional inputs, and configurable potentiometer channels, with manually synchronized HID report transmission.</li>
-
-    <li>Implemented a 1 ms periodic HID output scheduler using <code>vTaskDelayUntil()</code>, alongside configurable RP2040 core affinity, interrupt-driven sensor notifications, and queue-based latest-sample delivery.</li>
-
-    <li>Designed robust input-conditioning routines including 8-sample potentiometer oversampling, EMA smoothing, output hysteresis, quadrature state-machine decoding, and software button debouncing.</li>
-
-    <li>Developed an embedded calibration and configuration system with automatic tare, adjustable full-scale sensitivity, deadzone and response curves, axis inversion, OLED-based diagnostics, and flash persistence using versioned configuration data and FNV-1a checksum validation.</li>
-
-    <li>Implemented sensor timeout detection and ADC recovery, plus real-time telemetry for acquisition counts, task execution time, HID report counts, and core assignment.</li>
-  </ul>
-</details>
-</article>
-
-<article data-type="hardware">
-<h2>Vibration Induced Locomotion in a Spherical Robot</h2>
-<div class="media-container">
-    <div class="media">
-        <img src="images/image.png" alt="P5345">
-    </div>
-
-    <div class="media">
-        <img src="images/image2.png" alt="123">
-    </div>
-    <div class="media">
-        <img src="images/image3.png" alt="Project 2">
-    </div>
-    </div>
-<details>
-  <summary>Details</summary>
-  <ul>
-    <li>Designed a spherical mobile robot employing vibration-induced locomotion to navigate uneven terrain, confined spaces, and debris-filled environments without conventional wheels or legs.</li>
-
-    <li>Developed a four-motor actuation architecture with symmetrically arranged, angled vibration motors (120° configuration), enabling directional movement and rolling through selective motor activation.</li>
-
-    <li>Integrated a gas-sensing module for continuous environmental monitoring and detection of hazardous gas concentrations, with threshold-based leak identification.</li>
-
-    <li>Explored unconventional locomotion mechanisms for robotic inspection and search-and-rescue applications in hazardous and inaccessible environments.</li>
-  </ul>
-</details>
-</article>
-
-<article data-type="software">
-<h2>Budget SLAM Scanner | MCU-Based Spatial Scanning System</h2>
+<h2>Swarings: Ring-Based Musical Interface</h2>
 <!-- <div class="media"><span>Add images/project3.jpg</span><img src="images/project3.jpg" alt="Photo of project 3"></div> -->
  <div class="video-container">
     <iframe
-        src="https://www.youtube.com/embed/q72yDb2Oq8o"
+        src="https://www.youtube.com/embed/Udih5roTKNM"
         title="Project Demonstration"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; 
@@ -88,58 +27,15 @@
 <details>
   <summary>Details</summary>
   <ul>
-    <li>Designed and developed a low-cost 360° 2D scanning system using an MCU, dual Time-of-Flight sensors, and a servo-driven scanning mechanism.</li>
+    <li>Designed a custom ring-style mechanical linkage that converts PlayStation-style joystick rotational input into linear sliding motion along one axis and rotational motion along the other, enabling intuitive multi-axis musical interaction.</li>
 
-    <li>Implemented a dual-sensor scanning architecture that combines a 180° servo sweep with complementary sensor orientations to achieve full 360° environmental distance mapping.</li>
+    <li>Developed an embedded interface integrating 13 joystick inputs through multiple I²C ADCs and I²C Buses, with USB-HID (MiDi) support for seamless host-system interaction.</li>
 
-    <li>Developed real-time WebSocket communication for streaming individual distance measurements and complete scan datasets to a browser-based visualization interface.</li>
+    <li>Implemented event-driven data transmission to minimize redundant communication and processing overhead, optimizing firmware efficiency for resource-constrained platforms such as the Arduino Leonardo.</li>
 
-    <li>Optimized sensor acquisition and scanning performance through continuous ranging, configurable angular resolution, and adjustable sweep timing.</li>
+    <li>Optimized I²C communication and embedded data acquisition to ensure reliable, low-latency input handling, achieving under 10 ms end-to-end latency from touch detection to sound generation.</li>
 
-    <li>Implemented independent I²C addressing for both ToF sensors using XSHUT control, enabling reliable multi-sensor integration on a shared I²C bus.</li>
-  </ul>
-</details>
-</article>
-
-<article data-type="hardware">
-<h2>Reverse Engineering of a Quad Lock Mechanism</h2>
-<!-- <div class="media"><span>Add images/project3.jpg</span><img src="images/project3.jpg" alt="Photo of project 3"></div> -->
- <div class="video-container">
-    <iframe
-        src="https://www.youtube.com/embed/Kzz3Tt69A0M"
-        title="Project Demonstration"
-        frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; 
-               encrypted-media; gyroscope; picture-in-picture; 
-               web-share"
-        allowfullscreen>
-    </iframe>
-</div>
-<details>
-  <summary>Details</summary>
-  <ul>
-    <li>Reverse-engineered the complete mechanical assembly of a commercial Quad Lock mounting system, including its twist-lock, engagement, locking and release mechanisms.</li>
-
-    <li>Developed a detailed 3D CAD model to replicate the mechanism's geometry and mechanical interactions.</li>
-
-    <li>Fabricated a functional prototype using 3D printing and successfully validated the complete locking and release operation.</li>
-
-    <li>Explored mechanical fit, component interaction, tolerances and functional reliability through physical prototyping.</li>
-  </ul>
-</details>
-</article>
-
-<article data-type="hardware">
-<h2>ELRS Handset</h2>
-<div class="media"><span></span><img src="images/elrshandset.png" alt="Photo of project 3"></div>
-<details>
-  <summary>Details</summary>
-  <ul>
-    <li>Designed and developed a compact embedded RF transmitter handset for long-range UAV command and control, integrating an ExpressLRS (ELRS) module with the main controller MCU.</li>
-
-    <li>Implemented the CRSF serial communication protocol for high-speed, low-latency data exchange, supporting real-time transmission and processing of up to 16 independent control channels.</li>
-
-    <li>Designed the enclosure and the two-axis joystick, focusing on ergonomic grip, intuitive control, and convenient access to buttons and switches.</li>
+    <li>Integrated mechanical, electronic, and firmware subsystems to enable responsive, real-time musical interaction.</li>
   </ul>
 </details>
 </article>
